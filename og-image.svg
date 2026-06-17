@@ -1,0 +1,33 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#101316"/>
+  <!-- ambient glow -->
+  <ellipse cx="340" cy="160" rx="420" ry="360" fill="#12b5a0" opacity="0.06"/>
+
+  <!-- assay seal mark -->
+  <g transform="translate(92, 92)">
+    <circle cx="34" cy="34" r="31" stroke="#12b5a0" stroke-width="1.6" opacity="0.85"/>
+    <circle cx="34" cy="34" r="25" stroke="#12b5a0" stroke-width="2.6"/>
+    <g stroke="#12b5a0" stroke-width="2.8" stroke-linecap="round">
+      <line x1="34" y1="25" x2="34" y2="43"/>
+      <line x1="24" y1="30" x2="44" y2="30"/>
+    </g>
+    <path d="M24 30 l-3 6 h6 z" fill="#12b5a0"/>
+    <path d="M44 30 l-3 6 h6 z" fill="#12b5a0"/>
+    <text x="86" y="48" font-family="'Space Grotesk', Arial, sans-serif" font-size="40" font-weight="600" fill="#fbfcfc">Metriq</text>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="94" y="270" font-family="'Geist Mono', monospace" font-size="21" letter-spacing="4" fill="#12b5a0">LEGAL-TRADE METROLOGY · KENYA</text>
+
+  <!-- headline -->
+  <text x="90" y="362" font-family="'Space Grotesk', Arial, sans-serif" font-size="82" font-weight="600" letter-spacing="-2" fill="#fbfcfc">A weight no one</text>
+  <text x="90" y="452" font-family="'Space Grotesk', Arial, sans-serif" font-size="82" font-weight="600" letter-spacing="-2" fill="#fbfcfc">can cheat.</text>
+
+  <!-- subhead -->
+  <text x="92" y="512" font-family="'Geist', Arial, sans-serif" font-size="26" fill="#93a1ab">Legal-for-trade scales and dispensers that prevent cheating.</text>
+
+  <!-- footer strip -->
+  <rect x="0" y="566" width="1200" height="64" fill="#0b0d0f"/>
+  <line x1="0" y1="566" x2="40" y2="566" stroke="#12b5a0" stroke-width="2"/>
+  <text x="90" y="606" font-family="'Geist Mono', monospace" font-size="21" fill="#93a1ab">metriq.cseco.co.ke</text>
+</svg>
