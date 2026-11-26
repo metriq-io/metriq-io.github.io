@@ -1,3 +1,5 @@
-:HL["/_next/static/chunks/3922a0179c7a5208.css","style"]
+:HL["/_next/static/chunks/3q4kql5ewthxc.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap","style"]
-0:{"buildId":"_eM_sxyEDnr23SO7-TJ-V","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"how-it-works","paramType":null,"paramKey":"how-it-works","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"how-it-works","h":96,"c":"$Q2"}]]
+0:{"b":"XgNEjyANAoW7YufW1x22_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
